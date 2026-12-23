@@ -1,6 +1,6 @@
 ! Title: Własne
-
 ! Expires: 1 day
+
 
 /opensubtitles\.org\/[a-z]{2}\/[^.]{52}/$script
 
@@ -195,115 +195,6 @@ web.adblade.com##HTML
 
 ||adcpm.com^
 
-bc.vc##+js(noeval-if, http:\/\/track.bcvc.mobi\/earn.php?zone=)
-bc.vc##+js(set, clicked_count, 1)
-
-@@||dausel.co^$script,domain=al.ly
-al.ly#@#INS.adsbygoogle
-||bc.vc/js/bcvc_go.js$script,third-party
-||ouo.io/images/b1.png
-||ouo.io/images/b2.png
-!https://ouo.io/3AQW31
-||ouo.io/ga/ga.js
-
-!Title: Url shorteners
-!http://www.writeurl.com/text/url/piterz
-@@||ADYOU.ME^$generichide
-@@||adyou.me/cdn-cgi/pe/bag2?r[]=https%3A%2F%2Fajax.googleapis.com
-@@||ajax.cloudflare.com/cdn-cgi/nexp/dok*/cloudflare.min.js$domain=adyou.me
-adyou.me##DIV.advert.benner-new
-||adyou.me/cdn-cgi/pe/bag2?r[]=
-@@||AL.LY^$generichide
-@@/liveadexchanger\.com\/a\/display\.php\?r=[0-9]{7}$/$script,domain=al.ly
-@@||al.ly/clickadu.com/apu.php?
-al.ly##A[href="https://al.ly/user/register?ref=1"]
-al.ly##DIV.ads
-al.ly##FORM#form-captcha > HR
-al.ly##+js(nobab)
-al.ly##+js(nofab.js)
-||ad2up.com/afu.php$subdocument,important,redirect=noopframe,domain=al.ly
-||al.ly/*apu.php
-||al.ly/clickadu.com$script,important,redirect=noopjs
-||al.ly/static/fuckadblock.min.js$important,script,redirect=fuckadblock.js-3.2.0
-||marketing.al.ly^
-@@||BC.VC^$generichide
-bc.vc##DIV.fly_head_bottom
-bc.vc##IFRAME.fly_fram
-||bc.vc/*beacon
-||bc.vc/*download.php
-||bc.vc/*efes.js
-@@||COINLINK.CO^$generichide
-coinlink.co##INS.adsbygoogle
-@@||CROCO.ME^$generichide
-@@||DMUS.IN^$generichide
-@@||dmus.in/img/new-logo.png
-@@||keeplinks.eu^$generichide
-keeplinks.eu##DIV.add_box
-keeplinks.eu##DIV.top_ad
-@@||LINK.TL^$generichide
-$popup,domain=link.tl
-$subdocument,domain=link.tl
-link.tl##A[style="width:100%; height:100%; display:block!important; position:fixed; top:0px; left:0px;cursor: pointer;z-index: 2147483647;"]
-link.tl##DIV.fly_head_ad
-link.tl##DIV.fly_head_bottom
-||aff.bstatic.com$domain=link.tl
-||connect.digital$domain=link.tl
-||link.tl/*tab.js
-||link.tl/js/entry$third-party
-@@||LINKSHRINK.NET^$generichide
-$popup,domain=linkshrink.net
-$subdocument,domain=linkshrink.net
-@@||ad8k.com/ads/ad_forum_$domain=linkshrink.net
-@@||linkshrink.net$popup,domain=linkshrink.net
-@@||shipthankrecognizing.info/path/ads/ads.js$domain=linkshrink.net
-linkshrink.net##BODY > A[style][onclick]:last-child
-linkshrink.net##BODY:last-child > DIV:last-child
-linkshrink.net##BODY:last-child > SCRIPT[type="text/javascript"] + DIV
-linkshrink.net##DIV.ftr1
-||linkshrink.net/*beacon
-@@||OUO.IO^$generichide
-||ouo.io/*download-ad.png
-||ouo.io/*full-page-script.js
-||ouo.io/*pop*.js
-@@||OUO.PRESS^$generichide
-ouo.press##INS.adsbygoogle
-@@||SH.ST^$generichide
-@@||sh.st/shortest-url/end-adsession?adSessionId=
-@@||VIID.ME^$generichide
-@@||viid.me/shortest-url/end-adsession?adSessionId=
-sh.st,viid.me##DIV.skip-advert
-sh.st,viid.me##a[href="javascript:void(0)"]
-sh.st,viid.me##a[style][onclick]
-sh.st,viid.me##script + a[onclick]
-||sh.st/*tracking
-||sh.st/*adSessionId=
-||viid.me/*tracking
-||viid.me/*adSessionId=
-@@||SHINK.IN^$generichide
-@@||shink.in/*showads.js
-||shink.in/*p.$script
-shink.in##INS.adsbygoogle
-@@||SHORT.AM^$generichide
-@@||short.am/assets/images/logoxs.png
-short.am##DIV.adsense
-@@||SPASTE.COM^$generichide
-spaste.com##DIV#adcopy-lightbox
-spaste.com##INS.adsbygoogle[style="display:inline-block;width:336px;height:280px"]
-spaste.com##INS.adsbygoogle[style="display:inline-block;width:728px;height:90px"]
-spaste.com##DIV#template-contactform-message > H5
-||maps.googleapis.com$domain=spaste.com
-||spaste.com/ads/
-||spaste.com/themes/site/js/gmap
-@@||USKIP.ME^$generichide
-@@||uskip.me/assets/js/getVar.js
-||uskip.me/assets/js/getVar.js
-@@||ZYTPIRWAI.NET^$generichide
-about:blank$popup,domain=zytpirwai.net
-zytpirwai.net##TD.center[multilinks-noscroll="true"] > A#advertise
-zytpirwai.net##TD:has(A#advertise)
-zytpirwai.net##script:contains(e,n,t)
-||zytpirwai.net/*track
-
 adfoc.us##+js(acis, Math, zfgloaded)
 
 @@||app.adjust.com/*?deep_link=$first-party,document
@@ -350,6 +241,14 @@ adybrands.in,gaminplay.com,mytop5.club,sevenjournals.com,videolyrics.in,vikashme
 adybrands.in,gaminplay.com,mytop5.club,sevenjournals.com,videolyrics.in,vikashmewada.com##+js(nobab)
 vikashmewada.com##+js(set, document.onmousedown, noopFunc)
 
+!Title: Url shorteners
+!http://www.writeurl.com/text/url/piterz
+@@||ADYOU.ME^$generichide
+@@||adyou.me/cdn-cgi/pe/bag2?r[]=https%3A%2F%2Fajax.googleapis.com
+@@||ajax.cloudflare.com/cdn-cgi/nexp/dok*/cloudflare.min.js$domain=adyou.me
+adyou.me##DIV.advert.benner-new
+||adyou.me/cdn-cgi/pe/bag2?r[]=
+
 ||afilo.pl^
 
 agoda.com##ol.hotel-list-container > li.PropertyCard:has(div.SelectedProperty) ~ li.PropertyCard
@@ -372,6 +271,22 @@ tpi.li##[style="position: fixed; inset: 0px; z-index: 2147483647; pointer-events
 ||airbnb.pl^$document,removeparam=s
 ||airbnb.pl^$document,removeparam=slcid
 ||airbnb.pl^$document,removeparam=slug
+
+@@||dausel.co^$script,domain=al.ly
+al.ly#@#INS.adsbygoogle
+@@||AL.LY^$generichide
+@@/liveadexchanger\.com\/a\/display\.php\?r=[0-9]{7}$/$script,domain=al.ly
+@@||al.ly/clickadu.com/apu.php?
+al.ly##A[href="https://al.ly/user/register?ref=1"]
+al.ly##DIV.ads
+al.ly##FORM#form-captcha > HR
+al.ly##+js(nobab)
+al.ly##+js(nofab.js)
+||ad2up.com/afu.php$subdocument,important,redirect=noopframe,domain=al.ly
+||al.ly/*apu.php
+||al.ly/clickadu.com$script,important,redirect=noopjs
+||al.ly/static/fuckadblock.min.js$important,script,redirect=fuckadblock.js-3.2.0
+||marketing.al.ly^
 
 ||dmtracking2.alibaba.com
 
@@ -418,6 +333,9 @@ aliexpress.com##.j7_ae:style(display: block !important; overflow: unset !importa
 
 !https://alitems.site/g/1e8d1144945c60fb7bcd16525dc3e8/?subid=thieve&subid1=eyJhIjoiIiwiYiI6IiJ9&subid2=&subid3=&ulp=https://www.aliexpress.com/item/1005003340507873.html
 @@||alitems.site/*&ulp=$document,first-party
+
+alkohole-domowe.com###message_after_first_post
+alkohole-domowe.com###page-body > div:not([class]):first-child:has(div[style="margin:0px auto 10px auto; display:table;text-align:center"] > a > img)
 
 !allegro.pl##+js(href-sanitizer, a[href^="https://allegro.pl/events/clicks?emission_unit_id="][href*="&redirect=http"], ?redirect)
 allegro.pl##+js(href-sanitizer, a[href^="https://allegro.pl/events/clicks?emission_unit_id="][href*="&redirect=http"], ?redirect)
@@ -479,7 +397,6 @@ allegro.pl##div[data-box-name="Ranking Wrapper"]
 !-50% na piąty przedmiot, Rabat jest obliczany w koszyku od ceny najtańszego z przedmiotów objętych promocją.
 !https://allegro.pl/oferta/opiekacz-sandwich-gofrownica-grill-panini-amica-smk4011-3w1-700w-czarny-15138862274
 allegro.pl##div[data-box-name="Container carousel crossmultipack"]
-
 !https://allegro.pl/oferta/laptop-dla-nauczyciela-lenovo-thinkbook-16-g7-16-ryzen-5-16gb-ssd512gb-w11-17350113012
 !Co powiesz na...?
 !https://allegro.pl/oferta/laptop-dla-nauczyciela-lenovo-thinkbook-16-g7-16-ryzen-5-16gb-ssd512gb-w11-17350113012
@@ -540,6 +457,10 @@ allegro.pl##div[data-box-name="Two columns layout"] div[data-box-name="allegro.s
 !Sekcja "Zapytaj o ten produkt" pod parametrami produktu
 !https://allegro.pl/produkt/plecak-turystyczny-himountain-ab1069-c-20-40-l-czarny-1badc098-c7e5-4062-b796-5d4a71b6064c?offerId=18802373555
 allegro.pl##div[data-box-name="Two columns layout"] div[data-box-name="Container Parameters"] ~ div[data-box-name="allegro.ask.on.page.container"]:has(h4:has-text(Zapytaj o ten produkt))
+!Sekcja Polecane produkty na dole. Filtr bez has-tezt po to, żeby element był ukrywany przed załadowniaem elementu h2 przez js
+!https://allegro.pl/produkt/sciereczka-do-okularow-hoya-mikrofibra-4dd69a9e-37ef-42e3-a9bb-338d64a68d31?offerId=18522023501
+allegro.pl##div[data-box-name="Two columns layout"] ~ div[data-box-name="tabs_campaign_bpg_container"]:has(h2:has-text(Polecane produkty))
+allegro.pl##div[data-box-name="Two columns layout"] ~ div[data-box-name="tabs_campaign_bpg_container"]
 
 ||allegroimg.com/s400/$image
 
@@ -740,9 +661,6 @@ auslogics.com##SECTION#subscribed-form_section
 ||auslogics.com/en/articles/wp-content/themes/millenium/assets/js/subscribe.js
 auslogics.com##DIV.post-content P:has(:scope> A[href^="https://www.auslogics.com/go/blog_auslogics_fromarticles/"]) + P:has(:scope> IMG:only-child):xpath(self::node() | self::node()/preceding-sibling::P[1]):remove()
 
-@@||imasdk.googleapis.com/js/sdkloader/ima3.js|$script
-!Wiadomosci_mobilne
-||fonts.googleapis.com^$third-party,badfilter
 onet.pl##.adPlaceholder
 onet.pl##.adsContainer
 www.onet.pl##:matches-path(/^\/(?!.*\/.+)(.*&pid=.*&sid.*)$/):is(ARTICLE.NitroCard_nitroCard__56Zj6.NitroCard_useLCPElementHeight__az1Tu):others()
@@ -801,7 +719,6 @@ newsweek.pl##.spinner::before
 !imasdk.googleapis.com/js/core/bridge3.595.0_pl.html
 !_forceAutoplay
 newsweek.pl#@#DIV.pulsembed_embed:style(min-height: 100px !important;)
-||pulsembed.eu/amd/1.0.16/build/pulsembed.js
 auto-swiat.pl,businessinsider.com.pl,fakt.pl,forbes.pl,komputerswiat.pl,medonet.pl,newsweek.pl,noizz.pl,ofeminin.pl,onet.pl,plejada.pl,przegladsportowy.pl,vod.pl##.pulsembed_embed a:style(display: block !important;)
 auto-swiat.pl,businessinsider.com.pl,fakt.pl,forbes.pl,komputerswiat.pl,medonet.pl,newsweek.pl,noizz.pl,ofeminin.pl,onet.pl,plejada.pl,przegladsportowy.pl,vod.pl##.pulsembed_embed:style(opacity: 1 !important; visibility: visible !important;)
 auto-swiat.pl,businessinsider.com.pl,fakt.pl,forbes.pl,komputerswiat.pl,medonet.pl,newsweek.pl,noizz.pl,ofeminin.pl,onet.pl,plejada.pl,przegladsportowy.pl,vod.pl##.embed__video:style(min-height: unset !important;)
@@ -824,6 +741,10 @@ onet.pl##article div.ods-o-intext-card[data-section="czytaj-takze"]
 !https://businessinsider.com.pl/gospodarka/tam-moze-powstac-baza-wojsk-usa-w-polsce-w-gre-wchodza-dwie-lokalizacje/829rrb3
 businessinsider.com.pl##.ods-ads__ad-space
 businessinsider.com.pl##article div.ods-a-body-text:has(strong:first-child + a[data-section="zobacz-takze-body"]:last-child)
+!Reklamy
+poczta.onet.pl##div[class^="go"]:not(:has(*)):has-text(Reklama):upward(:not(:only-child):has(div[id^="slot-"]))
+!Puste przestrzenie pomiędzy kolejnymi elementami UL przy przewijaniu listy maili na stronie mobilnej
+poczta.onet.pl##section#js_MailsContainer div[role="group"] ul[style^="height:"]:remove-attr(style)
 
 autodime.com##+js(nano-sib, , , 0.02)
 autodime.com##+js(nano-stb, , , 0.02)
@@ -889,6 +810,16 @@ www.baeldung.com##.before-post-widgets
 ||vkontakte.ru$domain=banggood.com
 
 ||baqend.com^
+
+bc.vc##+js(noeval-if, http:\/\/track.bcvc.mobi\/earn.php?zone=)
+bc.vc##+js(set, clicked_count, 1)
+||bc.vc/js/bcvc_go.js$script,third-party
+@@||BC.VC^$generichide
+bc.vc##DIV.fly_head_bottom
+bc.vc##IFRAME.fly_fram
+||bc.vc/*beacon
+||bc.vc/*download.php
+||bc.vc/*efes.js
 
 bclikeqt.com,webhostingpost.com##+js(aeld, load, s65c)
 bclikeqt.com,webhostingpost.com##:is(IFRAME[src*="https://www.google.com/recaptcha/api2/anchor?"], IFRAME[src*="https://www.google.com/recaptcha/api2/bframe?"], .pub_300x250, .pub_300x250m, .pub_728x90, .text-ad, .textAd, .text_ad, .text_ads, .text-ads, .text-ad-links, A#surl, DIV#s65c, DIV.alert, FORM[id], DIV#adb_detected, SPAN#countdown, DIV#overlay):others()
@@ -988,6 +919,8 @@ $subdocument,domain=zypdvbupo.net|bohjrmvzefy.net|qdifkhrghxhbyw.net|sipmnteinoh
 !https://www.booking.com/searchresults.pl.html?label=gen173nr-10CAEoggI46AdIM1gEaLYBiAEBmAEzuAEXyAEP2AED6AEB-AEBiAIBqAIBuALlrIfUBsACAdICJDI3N2ExM2M0LTU3NWItNDg2Ni05MmZmLWI2MWZhNDg3MDE2YtgCAeACAQ&aid=304142&ss=Wroc%C5%82aw%2C+Polska&efdco=1&lang=pl&dest_id=-537080&dest_type=city&checkin=2026-08-18&checkout=2026-08-21&group_adults=2&no_rooms=1&group_children=0&nflt=roomfacility%3D38%3Btdb%3D3%3Bentire_place_bedroom_count%3D1%3Bmin_bathrooms%3D1%3Bpmt%3D101&order=price
 ||booking.com^$doc,frame,removeparam=label
 
+boop.pl##.ads
+
 bosejk.in##div#txt2, div#rtg-generate, h4#txt3, div#robot, button#robot, div#rtg-btn, div#rtg-snp2, #div-gpt-ad-3061307416813-0, .textads, .adsbygoogle:others()
 !https://github.com/uBlockOrigin/uAssets/discussions/27472#discussioncomment-12496867
 bosejk.in##+js(acs, detectDevTools)
@@ -1072,6 +1005,34 @@ cda.pl##.bx-j2
 ||cdnpure.com/static/share-button/
 
 ||nuvi.aws.cdntvn.pl/video/test.mp4
+
+!https://strumyk.cfd/e/vip/UK/tntsports1.php
+strumyk.cfd,strumyk.cv##+js(aeld, contextmenu)
+strumyk.cfd,strumyk.cv##+js(aopr, document.onkeydown)
+!https://cdnv-cdn.icu/shopping/?channel_id=polsat_sport_e1
+strumyk.cv,cdnv-cdn.icu,vcdn-4728.website,vcdn-4758.website##.jw-wrapper > div[style="opacity: 0; visibility: hidden; overflow: hidden; display: block; position: absolute; top: 0px; left: 0px; width: 100%; height: 100%;"]
+/embed.js$script,3p,domain=strumyk.cv|cdnv-cdn.icu|vcdn-4728.website|vcdn-4758.website
+!https://cdnv-cdn.icu/shopping/?channel_id=polsat_sport_e1
+strumyk.cv,cdnv-cdn.icu,vcdn-4728.website,vcdn-4758.website##+js(nosiif, showMoveIP)
+strumyk.cv,cdnv-cdn.icu,vcdn-4728.website,vcdn-4758.website##+js(nosiif, showMoveSession)
+strumyk.cv,cdnv-cdn.icu,vcdn-4728.website,vcdn-4758.website##+js(nostif, showMoveIP)
+strumyk.cv,cdnv-cdn.icu,vcdn-4728.website,vcdn-4758.website##+js(nostif, showMoveSession)
+strumyk.cv,cdnv-cdn.icu,vcdn-4728.website,vcdn-4758.website##.jw-text-watermark
+strumyk.cv,cdnv-cdn.icu,vcdn-4728.website,vcdn-4758.website##.jw-text-session
+!https://cdnv-cdn.icu/shopping4/?channel_id=polsat_sport_e1
+!https://strumyk.cv/telewizja/player.php?c=eurosport4
+strumyk.cv,cdnv-cdn.icu,vcdn-4728.website,vcdn-4758.website##+js(nosiif, moveIP)
+strumyk.cv,cdnv-cdn.icu,vcdn-4728.website,vcdn-4758.website##+js(nosiif, moveSess)
+strumyk.cv,cdnv-cdn.icu,vcdn-4728.website,vcdn-4758.website##+js(nostif, moveIP)
+strumyk.cv,cdnv-cdn.icu,vcdn-4728.website,vcdn-4758.website##+js(nostif, moveSess)
+strumyk.cv,cdnv-cdn.icu,vcdn-4728.website,vcdn-4758.website###wm-ip
+strumyk.cv,cdnv-cdn.icu,vcdn-4728.website,vcdn-4758.website###wm-sess
+!https://cdnv-cdn.icu/shopping/?channel_id=polsat_sport_e1
+!https://cdnv-cdn.icu/shopping4/?channel_id=polsat_sport_e1
+!https://strumyk.cv/telewizja/player.php?c=eurosport4
+strumyk.cv,cdnv-cdn.icu,vcdn-4728.website,vcdn-4758.website##+js(aeld, contextmenu)
+strumyk.cv,cdnv-cdn.icu,vcdn-4728.website,vcdn-4758.website##video:remove-attr(disableremoteplayback)
+strumyk.cv,cdnv-cdn.icu,vcdn-4728.website,vcdn-4758.website##video:watch-attr(disablepictureinpicture):remove-attr(disablepictureinpicture)
 
 ||opinie.ceneo.pl/script|$script,third-party
 ||ssl.ceneo.pl/shops/rc.js?accountGuid=$third-party
@@ -1172,6 +1133,13 @@ chomikuj.pl##.fileActionsButtons:style(visibility: visible !important;)
 chomikuj.pl##input[name="selectFileItem"]:style(width: 200px; height: 200px !important)
 chomikuj.pl##div#ui-tooltip-editFolderWindow:style(width: unset !important; max-width: unset !important;)
 chomikuj.pl##div#ui-tooltip-editFolderWindow input#FolderName:style(width: 700px !important;)
+rp.pl##a.placement--marketing
+rp.pl##div.header--panel--top:has(a.placement--marketing)
+rp.pl##.ad--breaker
+rp.pl##div#intextVideo:has(.normalAdvert)
+rp.pl##.headerSpacer
+rp.pl##.main--header--article .main--header--inner:style(height: auto !important;)
+rp.pl##.main--header .main--header--inner:style(height: auto !important;)
 
 !https://smallbusiness.chron.com/change-numbers-microsoft-word-2010-documents-79039.html
 ||chron.com/dist/js/infinite-scroll.js
@@ -1279,6 +1247,9 @@ codeproject.com##DIV.text-sidebar > DIV.padded-top[style="height:250px"]
 ! 22.06.2020 https://www.codeproject.com
 www.codeproject.com##.bottom-promo
 
+@@||COINLINK.CO^$generichide
+coinlink.co##INS.adsbygoogle
+
 ||computerworm.net/sw.js
 
 @@||converti.se/click/*/?sid=*&tag1=*&tag2=*&deep_link=$first-party
@@ -1321,6 +1292,8 @@ crazyblog.in##.banner
 @@||cricworld.club^$ghide
 cricworld.club##+js(aeld, DOMContentLoaded, color: white)
 cricworld.club##DIV#floatLayer1
+
+@@||CROCO.ME^$generichide
 
 croco.site##INS.adsbygoogle
 
@@ -1474,6 +1447,9 @@ dmarket.com##.Doppler.tag-CS\:GO.csgo.email-popup
 dmarket.com##.mfp-ready.mfp-auto-cursor.mfp-close-btn-in.mfp-wrap
 dmarket.com##.mfp-ready.mfp-bg
 dmarket.com##.c-dheroesBanner
+
+@@||DMUS.IN^$generichide
+@@||dmus.in/img/new-logo.png
 
 @@||dobreprogramy.pl^$generichide
 dobreprogramy.pl##A.no-mobile
@@ -1667,6 +1643,8 @@ ebookers.ie##div[data-stid="property-listing-results"] > div.uitk-spacing:has(.u
 
 ||eclkmpsa.com
 
+ecmentarze.pl##+js(acs, document.getElementById, antiAdblockWall)
+
 @@||ads.edipresse.pl/detector.min.js
 
 ||educing.info
@@ -1810,8 +1788,17 @@ m.facebook.com##BODY.touch:style(cursor: auto !important)
 m.facebook.com##._5rgr:style(user-select: unset !important)
 ||facebook.com^$3p,badfilter
 messenger.com,facebook.com##+js(href-sanitizer, a[href^="https://l.facebook.com"][href*="?u=http"], ?u)
-facebook.com##div.__fb-light-mode > div > div[role="dialog"] > div:has(a[aria-labelledby][aria-labelledby][href]):remove-attr(class)
-facebook.com##div.__fb-light-mode > div > div[role="dialog"] > div:has(a[aria-labelledby][aria-labelledby][href]) > div > div > div:remove-attr(class)
+!Bez aria-labelledby bo post na który weszło się bezpośrednio nie miał tego, miał tylko aria-describedby
+!div.__fb-light-mode > div > div[role="dialog"] > div:has(a[aria-describedby][href])
+facebook.com##div.__fb-light-mode > div > div[role="dialog"] > div:has(a[aria-describedby][href]):remove-attr(class)
+facebook.com##div.__fb-light-mode > div > div[role="dialog"] > div:has(a[aria-describedby][href]) > div > div > div:remove-attr(class)
+facebook.com##html.unselectable:remove-class(unselectable)
+facebook.com##html[style="overscroll-behavior-y: none; touch-action: none; overflow: hidden;"]:remove-attr(style)
+facebook.com##div[style="width:100%;height:100%"] div[role="dialog"][tabindex="-1"]:has(.fblox-cookie-banner-hidden)
+facebook.com##+js(facebook-sponsored-marker-shadow-root-text)
+facebook.com##+js(facebook-sponsored-marker-span)
+facebook.com##div[aria-posinset]:has(span.block_this)
+facebook.com##div[aria-posinset]:has(a.block_this[role="link"][tabindex="0"])
 
 ||fancybar.net^
 
@@ -1824,6 +1811,11 @@ fast-down.com##div.download_page div[style="width:336px; height:280px"]
 ||fast-tracker.co/0-bb/yandex-70.png
 ||yastatic.net^$domain=fast-tracker.co
 
+!https://cdnv-cdn.icu/shopping/?channel_id=polsat_sport_e1
+!https://cdnv-cdn.icu/shopping4/?channel_id=polsat_sport_e1
+!https://strumyk.cv/telewizja/player.php?c=eurosport4
+||customer-vz2c0b.fastestservers.shop/embed.js
+
 ||i122.fastpic.org/big/2023/0918/e4/89bae4d0236d303e43161939a2ea94e4.png
 ||i124.fastpic.org/big/2024/0922/8d/4133fa01daed06ebffc58ed3d203ca8d.png
 ||i125.fastpic.org/big/2025/0630/45/2dc2dd329373b520ff3c89ac2bdf5d45.png
@@ -1833,12 +1825,16 @@ fast-down.com##div.download_page div[style="width:336px; height:280px"]
 ||player.fatchilli.media/body.js
 ||static.fatchilli.media/stickyBanner.js
 
-@@||fc-lc.com^$ghide
 /nt.js$domain=fc-lc.*
 fc-lc.*###iframe_id, .text-left:style(clip-path: circle(0) !important;)
+
+@@||fc-lc.com^$ghide
+
 fc-lc.xyz##form#link-view > iframe#iframe_id
 fc-lc.xyz###iframe_id, .text-left
+
 fc.lc##iframe#iframe_id
+
 fcc.lc##DIV#content > H2.text-center
 fcc.lc##DIV#content > P:last-child
 
@@ -2157,8 +2153,13 @@ google.com##+js(aeld, contextmenu)
 www.google.com##:matches-path(/\/search(?=[^#]*[?&]udm=48(&|#|$))/)  div#search div#rso[data-async-context="query:"] > div:has(a[href^="https://jbzd.com.pl/uzytkownik/"], a[href^="https://m.jbzd.com.pl/uzytkownik/"])
 !https://www.google.com/maps/place/Traffic+Hotel+Wroc%C5%82aw/@51.106247,17.0318774,691m/data=!3m1!1e3!4m9!3m8!1s0x470fc273fa25c6d7:0x515baafcb08812c9!5m2!4m1!1i2!8m2!3d51.106247!4d17.0318774!16s%2Fg%2F11fj3lprhn!5m1!1e2?entry=ttu&g_ep=EgoyMDI2MDgxMi4wIKXMDSoASAFQAw%3D%3D
 google.com##+js(href-sanitizer, a[href^="https://www.google.com/travel/lodging/clk?"][href*="&pcurl="], ?pcurl)
+mail.google.com##div[id=":1"] div[role="listitem"]  a[href*="linkedin.com/comm/feed/update/urn:li:activity"]:not([aria-label="Dowiedz się więcej"]):remove-attr(/href|target/)
 
 ||adservice.google.pl^
+
+@@||imasdk.googleapis.com/js/sdkloader/ima3.js|$script
+!Wiadomosci_mobilne
+||fonts.googleapis.com^$third-party,badfilter
 
 ||pagead2.googlesyndication.com^
 ||googlesyndication.com/pagead/js/adsbygoogle.js$important,script,badfilter
@@ -2625,6 +2626,10 @@ katcr.co##+js(aopw, Fingerprint2)
 kcsoftwares.com,kcsoftwares-alt.com##+js(refresh-defuser)
 kcsoftwares.com,kcsoftwares-alt.com##+js(remove-attr, target, #cse-search-box a.btn, complete)
 
+@@||keeplinks.eu^$generichide
+keeplinks.eu##DIV.add_box
+keeplinks.eu##DIV.top_ad
+
 ||kegsandremembrance.com^
 
 !Priorytet próby odtworzenia: 1
@@ -2678,6 +2683,8 @@ studiuj.uek.krakow.pl##.cookie
 studiuj.uek.krakow.pl###rasaWebchatPro
 
 krytykapolityczna.pl##ARTICLE ASIDE.book-item.site-commerc
+
+kupbilecik.pl##html:style(user-select: auto !important;)
 
 /nt.js$domain=labgame.io
 labgame.io##+js(aeld, , /_blank/i)
@@ -2756,15 +2763,40 @@ lifewire.com##html:style(overflow-y: visible !important;)
 
 ||limetorrents.info/sw.js
 
+@@||LINK.TL^$generichide
+$popup,domain=link.tl
+$subdocument,domain=link.tl
+link.tl##A[style="width:100%; height:100%; display:block!important; position:fixed; top:0px; left:0px;cursor: pointer;z-index: 2147483647;"]
+link.tl##DIV.fly_head_ad
+link.tl##DIV.fly_head_bottom
+||aff.bstatic.com$domain=link.tl
+||connect.digital$domain=link.tl
+||link.tl/*tab.js
+||link.tl/js/entry$third-party
+
 ||linkbucks.com/*WebResource.axd
 ||linkbucks.com/*advertise_website.gif
 ||linkbucks.com/*pop.swf
 
 ||links4earn.com/sw.js
 
+@@||LINKSHRINK.NET^$generichide
+$popup,domain=linkshrink.net
+$subdocument,domain=linkshrink.net
+@@||ad8k.com/ads/ad_forum_$domain=linkshrink.net
+@@||linkshrink.net$popup,domain=linkshrink.net
+@@||shipthankrecognizing.info/path/ads/ads.js$domain=linkshrink.net
+linkshrink.net##BODY > A[style][onclick]:last-child
+linkshrink.net##BODY:last-child > DIV:last-child
+linkshrink.net##BODY:last-child > SCRIPT[type="text/javascript"] + DIV
+linkshrink.net##DIV.ftr1
+||linkshrink.net/*beacon
+
 !Koniec: https://www.opensubtitles.org/pl/search/sublanguageid-eng/idmovie-54
 ! 2020-10-07 https://linkvertise.com
 ||linkvertise.com/NONE$image
+
+||nqct09.lionthrow.win/embed.js
 
 ||liveadexchanger.com
 
@@ -2994,6 +3026,7 @@ multiup.io##.page-header:style(height: unset !important;)
 multiup.io##tr.file.ui-selectee div.truncate:style(overflow-x: unset !important;)
 !uBlock filters – Ads
 multiup.io##input[type="password"]:remove-attr(type)
+@@||vik1ngf1le.online^$popup,domain=multiup.io
 
 multiup.org##.well.success.text-center
 multiup.org##DIV.ui-pnotify
@@ -3102,7 +3135,7 @@ nytimes.com##DIV.gdpr.shown
 obrazkowo.pl##div.bg-media a.stretched-link:remove-attr(/href|class/)
 obrazkowo.pl##:matches-path(/\/[a-z0-9]{32}\//) nav a.navbar-brand, div.bg-media:others()
 !||obrazkowo.pl/*/*$csp=script-src 'self'; connect-src 'none'; style-src 'none';,domain=obrazkowo.pl,first-party
-/^https?:\/\/obrazkowo\.pl\/[a-z0-9]{32}\//$csp=script-src 'self'; connect-src 'none'; style-src 'none';,domain=obrazkowo.pl,first-party
+/^https?:\/\/obrazkowo\.pl\/[a-z0-9]{32}\//$document,1p,csp=script-src 'self'; style-src 'none';,from=obrazkowo.pl
 
 ||ocdn.eu/faktucs/static/assets/js/smartlink.js
 ||ocdn.eu/pulscms/MDA_/ae9ee2f410717cde6f2a5a75f4541cf0.jpg
@@ -3118,6 +3151,14 @@ obrazkowo.pl##:matches-path(/\/[a-z0-9]{32}\//) nav a.navbar-brand, div.bg-media
 ||officeshoes.pl^$doc,first-party,removeparam=utm_content
 ||officeshoes.pl^$doc,first-party,removeparam=utm_campaign
 ||officeshoes.pl^$doc,first-party,removeparam=utm_term
+
+oko.press##+js(json-prune, data.node.[].member_only_for_x_day)
+oko.press##+js(json-prune, data.nodes.[].member_only_for_x_day)
+oko.press##+js(json-prune, data.article_conversions_7d.[].article.member_only_for_x_day)
+oko.press##+js(json-prune, props.pageProps.apolloState.*.member_only_for_x_day)
+oko.press##+js(json-prune, [].props.pageProps.apolloState.*.member_only_for_x_day)
+oko.press##+js(json-prune-fetch-response, data.node.[].member_only_for_x_day)
+oko.press##+js(json-prune-fetch-response, data.nodes.[].member_only_for_x_day)
 
 ||tutorials.olamdrive.com/stream?filename=[OlaMovies]%20How%20To%20Go%20Through%20Shortener%20Ads%20[Anylinks.in].mp4
 
@@ -3155,6 +3196,9 @@ olx.pl##div.css-1vnmjfl:has(>div.css-8bh8rc)
 !https://www.olx.pl/d/oferta/plecak-ribok-okazja-CID87-ID1bx015.html?search_reason=search%7Corganic
 ||olx.pl/d/oferta/$doc,first-party,removeparam=search_reason
 olx.pl##div.listing-item-badge-portal-root > div[data-testid="listing-grid"] > div[id]:has(a h4:has-text(/torba|stelaż|dziec|kółk|wojskow|toreb|walizka|aaaaaaaaaaaaaaaaaa/i))
+!"Zapisz to wyszukiwanie, Damy Ci znać o nowych ogłoszeniach, które do niego pasują." w układzie galerii
+!https://www.olx.pl/elektronika/sprzet-audio/sluchawki/sluchawki-bezprzewodowe/q-oppo/?search%5Border%5D=filter_float_price:asc&search%5Bfilter_float_price:from%5D=100&search%5Bfilter_float_price:to%5D=200&search%5Bfilter_enum_state%5D%5B0%5D=new&view=grid
+olx.pl##div.listing-item-badge-portal-root > div[data-testid="listing-grid"] > div:not([class]):has(.css-eqx7kd)
 
 ||onclasrv.com^
 
@@ -3378,6 +3422,18 @@ www.otodom.pl##div.css-1l60ty6
 
 ||otube.pl^$document,badfilter
 
+||ouo.io/images/b1.png
+||ouo.io/images/b2.png
+!https://ouo.io/3AQW31
+||ouo.io/ga/ga.js
+@@||OUO.IO^$generichide
+||ouo.io/*download-ad.png
+||ouo.io/*full-page-script.js
+||ouo.io/*pop*.js
+
+@@||OUO.PRESS^$generichide
+ouo.press##INS.adsbygoogle
+
 @@||punosy.xyz/cdn/modules/click-request/module.min.js$domain=ouo.today
 
 ! 7 maj 2024 https://ourmatch.me
@@ -3578,6 +3634,8 @@ pracuj.pl##div[data-floating-ui-portal]:has(>div._floating_1wf06_1)
 pracuj.pl##div#offers-list > div[data-test="section-offers"] > div:has(div[class^="offer-tile_"]:has(h2[class^="offer-tile_"]:has-text(/niderlandzki|French|German|hiszpański|Dutch|Finnish|Swedish|Russian|Czech|Greek|Norwegian|niemiecki|lektor|Danish|Spanish|szwedzki|fiński|italian|Hungarian|Portuguese|aaaaaaaaaaaaaa|aaaaaaaaaaaaaa/i)))
 !Włącz żeby zobaczyć promowane oferty pracy zdalnej z Całej Polski
 pracuj.pl##body > div[id][data-floating-ui-portal]
+!Oferty z innych lokalizacji, które mogą Cię zainteresować
+pracuj.pl##div[class^="listing_"][data-test="range-box-section"]
 
 !Chyba pasek ładowania
 ||prem.link/themes/css/pace.min.js
@@ -3636,6 +3694,8 @@ programiz.com##:is(DIV.editor-contents, DIV.left-bar > DIV.card-alt):others()
 ||ads.puffnetwork.com^
 
 ||puhtml.com^
+
+||pulsembed.eu/amd/1.0.16/build/pulsembed.js
 
 ||pureadexchange.com^
 
@@ -3771,7 +3831,7 @@ rlsbb.to##article:has(a[href^="https://www.hbomax.com/shows/stuart-fails-to-save
 rlsbb.to##article:has(a[href="https://www.tvmaze.com/shows/92113/the-man-will-burn"])
 rlsbb.to##article:has(a[href="https://www.tvmaze.com/shows/48090/star-trek-strange-new-worlds"])
 rlsbb.to##article:has(a[href^="https://www.trillertv.com/"])
-rlsbb.to##article:has(div.entry-summary > p:first-child > strong > span[style="color: #ff0000;"]:has-text(/Hindi|Japanese/))
+rlsbb.to##article:has(div.entry-summary > p:first-child > strong > span[style="color: #ff0000;"]:has-text(/Hindi|Japanese|Urdu|Thai/))
 rlsbb.to##article:has(a[href="aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"])
 rlsbb.to##article:has(a[href="http://www.tv.com/shows/wwe-wrestlemania/"])
 rlsbb.to##article:has(a[href="https://www.dazn.com/en-GB/competition/Competition:2w5dbpbxsaqyhodde8bzc8cgc"])
@@ -4146,6 +4206,55 @@ rlsbb.to##article:has(.imdb-rating:has-text(/[0-4]\.[0-9]\/10/i))
 rlsbb.to##article:has(.entry-summary:has-text(/(Hindi|Malay|Horror|Talk-Show|Music)/i))
 rlsbb.ru,rlsbb.to##a.host-RAPiDGATOR[href^="http://nfo.protected.to"]
 rlsbb.to##li#comment-0
+rlsbb.to##article:has(a[href="https://thetvdb.com/series/cunk-on-cinema"])
+rlsbb.to##article:has(a[href="https://www.tvmaze.com/shows/34685/the-gilded-age"])
+rlsbb.to##article:has(a[href="http://thetvdb.com/?tab=series&id=356992"])
+rlsbb.to##article:has(a[href="https://www.rottentomatoes.com/tv/maniacs_of_the_truth"])
+rlsbb.to##article:has(a[href="https://thetvdb.com/series/the-circle-us"])
+rlsbb.to##article:has(a[href="https://www.thetvdb.com/?id=261109&tab=series"])
+rlsbb.to##article:has(a[href="https://www.tvmaze.com/shows/48108/percy-jackson-and-the-olympians"])
+rlsbb.to##article:has(a[href="https://thetvdb.com/series/bills-included"])
+rlsbb.to##article:has(a[href="https://www.imdb.com/title/tt50666033/"])
+rlsbb.to##article:has(a[href="https://www.tvmaze.com/shows/82897/next-level-baker"])
+rlsbb.to##article:has(a[href="https://www.tvmaze.com/shows/36672/yellowjackets"])
+rlsbb.to##article:has(a[href="https://www.imdb.com/title/tt39741417/"])
+rlsbb.to##article:has(a[href="https://www.imdb.com/title/tt40225961/"])
+rlsbb.to##article:has(a[href="https://www.tvmaze.com/shows/95532/can-you-hide-shaq"])
+rlsbb.to##article:has(a[href="https://www.themoviedb.org/movie/1823449-the-tupac-tapes-with-angie-martinez"])
+rlsbb.to##article:has(a[href="https://www.tvguide.com/tvshows/p-valley/960970/"])
+rlsbb.to##article:has(a[href="https://www.tvmaze.com/shows/95765/my-favorite-murder"])
+rlsbb.to##article:has(a[href="https://www.imdb.com/title/tt51383874/"])
+rlsbb.to##article:has(a[href="https://www.imdb.com/title/tt27792190/"])
+rlsbb.to##article:has(a[href="https://www.imdb.com/title/tt27487379/"])
+rlsbb.to##article:has(a[href="https://www.tvmaze.com/shows/48830/only-murders-in-the-building"])
+rlsbb.to##article:has(a[href="https://www.tvmaze.com/shows/93302/wentworth-halfway-home"])
+rlsbb.to##article:has(a[href="https://www.imdb.com/title/tt35704111/"])
+rlsbb.to##article:has(a[href="https://www.imdb.com/title/tt43610460/"])
+rlsbb.to##article:has(a[href="https://www.imdb.com/title/tt7983898/"])
+rlsbb.to##article:has(a[href="https://www.imdb.com/title/tt53110328/"])
+rlsbb.to##article:has(a[href="https://tv.apple.com/us/show/timberlake/umc.cmc.4v3f5oodan8l5jvjcj6lo8j34"])
+rlsbb.to##article:has(a[href="https://thetvdb.com/series/sacred-jewel"])
+rlsbb.to##article:has(a[href="https://www.imdb.com/title/tt39044730/"])
+rlsbb.to##article:has(a[href="https://www.netflix.com/tj/title/82792125"])
+rlsbb.to##article:has(a[href="https://www.imdb.com/title/tt31259038/"])
+rlsbb.to##article:has(a[href="https://www.tvmaze.com/shows/83585/honey"])
+rlsbb.to##article:has(a[href="https://www.tvmaze.com/shows/77768/the-rainmaker"])
+rlsbb.to##article:has(a[href="https://www.tvmaze.com/shows/80035/its-florida-man"])
+rlsbb.to##article:has(a[href="https://www.bbc.co.uk/programmes/p0plh8pr"])
+rlsbb.to##article:has(a[href="https://www.imdb.com/title/tt35685457/"])
+rlsbb.to##article:has(a[href="https://www.tvmaze.com/shows/96300/alice"])
+rlsbb.to##article:has(a[href="https://www.imdb.com/title/tt37497791/"])
+rlsbb.to##article:has(a[href="aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"])
+rlsbb.to##article:has(a[href="https://www.thetvdb.com/series/rex#castcrew"])
+rlsbb.to##article:has(a[href="https://www.imdb.com/title/tt21444192/"])
+rlsbb.to##article:has(a[href="aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"])
+rlsbb.to##article:has(a[href="https://www.imdb.com/title/tt43659288/"])
+rlsbb.to##article:has(a[href="https://www.imdb.com/title/tt51593681/"])
+rlsbb.to##article:has(a[href="aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"])
+rlsbb.to##article:has(a[href="https://www.tvmaze.com/shows/76080/bookish"])
+rlsbb.to##article:has(a[href="https://www.tvmaze.com/shows/64815/the-good-ship-murder"])
+rlsbb.to##article:has(a[href="https://www.tvmaze.com/shows/56778/bad-monkey"])
+rlsbb.to##article:has(a[href="aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"])
 
 ||rnuhavi.ru^
 
@@ -4263,6 +4372,19 @@ sfd.pl##SECTION.page-top.sticky:style(position: absolute !important;)
 ||sfd.pl/SFD/TopImageForum/
 ||sfd.pl/getscript.ashx?q=
 
+@@||SH.ST^$generichide
+@@||sh.st/shortest-url/end-adsession?adSessionId=
+@@||VIID.ME^$generichide
+@@||viid.me/shortest-url/end-adsession?adSessionId=
+sh.st,viid.me##DIV.skip-advert
+sh.st,viid.me##a[href="javascript:void(0)"]
+sh.st,viid.me##a[style][onclick]
+sh.st,viid.me##script + a[onclick]
+||sh.st/*tracking
+||sh.st/*adSessionId=
+||viid.me/*tracking
+||viid.me/*adSessionId=
+
 shairs.co##+js(nano-sib)
 shairs.co##+js(nano-stb)
 shairs.co##div#ttrup:others()
@@ -4278,11 +4400,20 @@ shairs.co##div#ttrup:others()
 
 ||sharethis.com^
 
+@@||SHINK.IN^$generichide
+@@||shink.in/*showads.js
+||shink.in/*p.$script
+shink.in##INS.adsbygoogle
+
 ||shipthankrecognizing.info
 
 ! 31.07.2020 https://community.shopify.com
 community.shopify.com##.ui-widget-overlay
 community.shopify.com##.lia-in.lia-dialog-titleless.lia-panel-dialog-modal-valuesurvey.lia-panel-dialog-modal-simple.lia-panel-dialog.lia-content.ui-corner-all.ui-widget-content.ui-widget.ui-dialog
+
+@@||SHORT.AM^$generichide
+@@||short.am/assets/images/logoxs.png
+short.am##DIV.adsense
 
 !https://pcgamez-download.com/2014/04/battle-realms-winter-of-the-wolf-gog-torrent-uploaded-pc/
 shorte-st.online##+js(aopr, _0xcf30)
@@ -4368,6 +4499,15 @@ sourceforge.net###pg_dwnld #nels
 sourceforge.net##.dlp_newsletter_subscribe
 
 ||spaceshipads.com
+
+@@||SPASTE.COM^$generichide
+spaste.com##DIV#adcopy-lightbox
+spaste.com##INS.adsbygoogle[style="display:inline-block;width:336px;height:280px"]
+spaste.com##INS.adsbygoogle[style="display:inline-block;width:728px;height:90px"]
+spaste.com##DIV#template-contactform-message > H5
+||maps.googleapis.com$domain=spaste.com
+||spaste.com/ads/
+||spaste.com/themes/site/js/gmap
 
 ||speednetwork6.com
 
@@ -4461,10 +4601,6 @@ strumyczek.top##+js(acs, ConsoleBan)
 
 strumyk.*##+js(aeld, contextmenu)
 strumyk.*##+js(aopr, document.onkeydown)
-
-!https://strumyk.cfd/e/vip/UK/tntsports1.php
-strumyk.cfd,strumyk.cv##+js(aeld, contextmenu)
-strumyk.cfd,strumyk.cv##+js(aopr, document.onkeydown)
 
 strumyk.net##.zone
 
@@ -4880,7 +5016,6 @@ tweetdeck.twitter.com##main div[data-testid="cellInnerDiv"]:has(> div > div > di
 tweetdeck.twitter.com##main div[data-testid="cellInnerDiv"]:has(> div > div > div > h2 > div > span:has-text(Kogo obserwować)) + div[data-testid="cellInnerDiv"]
 tweetdeck.twitter.com##main div[data-testid="cellInnerDiv"]:has(> div > div > div > h2 > div > span:has-text(Kogo obserwować)) + div[data-testid="cellInnerDiv"] + div[data-testid="cellInnerDiv"]
 tweetdeck.twitter.com##main div[data-testid="cellInnerDiv"]:has(> div > div > div > h2 > div > span:has-text(Kogo obserwować)) + div[data-testid="cellInnerDiv"] + div[data-testid="cellInnerDiv"] + div[data-testid="cellInnerDiv"]
-
 !https://platform.twitter.com/embed/Tweet.html?creatorScreenName=knowyourmeme&dnt=true&embedId=twitter-widget-0&features=eyJ0ZndfdGltZWxpbmVfbGlzdCI6eyJidWNrZXQiOltdLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X2ZvbGxvd2VyX2NvdW50X3N1bnNldCI6eyJidWNrZXQiOnRydWUsInZlcnNpb24iOm51bGx9LCJ0ZndfdHdlZXRfZWRpdF9iYWNrZW5kIjp7ImJ1Y2tldCI6Im9uIiwidmVyc2lvbiI6bnVsbH0sInRmd19yZWZzcmNfc2Vzc2lvbiI6eyJidWNrZXQiOiJvbiIsInZlcnNpb24iOm51bGx9LCJ0ZndfZm9zbnJfc29mdF9pbnRlcnZlbnRpb25zX2VuYWJsZWQiOnsiYnVja2V0Ijoib24iLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X21peGVkX21lZGlhXzE1ODk3Ijp7ImJ1Y2tldCI6InRyZWF0bWVudCIsInZlcnNpb24iOm51bGx9LCJ0ZndfZXhwZXJpbWVudHNfY29va2llX2V4cGlyYXRpb24iOnsiYnVja2V0IjoxMjA5NjAwLCJ2ZXJzaW9uIjpudWxsfSwidGZ3X3Nob3dfYmlyZHdhdGNoX3Bpdm90c19lbmFibGVkIjp7ImJ1Y2tldCI6Im9uIiwidmVyc2lvbiI6bnVsbH0sInRmd19kdXBsaWNhdGVfc2NyaWJlc190b19zZXR0aW5ncyI6eyJidWNrZXQiOiJvbiIsInZlcnNpb24iOm51bGx9LCJ0ZndfdXNlX3Byb2ZpbGVfaW1hZ2Vfc2hhcGVfZW5hYmxlZCI6eyJidWNrZXQiOiJvbiIsInZlcnNpb24iOm51bGx9LCJ0ZndfdmlkZW9faGxzX2R5bmFtaWNfbWFuaWZlc3RzXzE1MDgyIjp7ImJ1Y2tldCI6InRydWVfYml0cmF0ZSIsInZlcnNpb24iOm51bGx9LCJ0ZndfbGVnYWN5X3RpbWVsaW5lX3N1bnNldCI6eyJidWNrZXQiOnRydWUsInZlcnNpb24iOm51bGx9LCJ0ZndfdHdlZXRfZWRpdF9mcm9udGVuZCI6eyJidWNrZXQiOiJvbiIsInZlcnNpb24iOm51bGx9fQ%3D%3D&frame=false&hideCard=false&hideThread=false&id=1349916293105856517&lang=en&origin=https%3A%2F%2Fknowyourmeme.com%2Fmemes%2Fi-owe-you-an-apology-i-wasnt-really-familiar-with-your-game&sessionId=d7594c3be18e46ab9ca11f7f0effec88324d9f88&siteScreenName=knowyourmeme&theme=light&widgetsVersion=6a3ad42b224df%3A1778106238597&width=550px
 ||platform.twitter.com^$doc,frame,removeparam=sessionId
 ||platform.twitter.com^$doc,frame,removeparam=features
@@ -4949,6 +5084,10 @@ uploadship.com##DIV.page-box
 userscloud.com##+js(aopw, decodeURIComponent)
 userscloud.com##I.fa.fa-2x.fa-check.text-success
 
+@@||USKIP.ME^$generichide
+@@||uskip.me/assets/js/getVar.js
+||uskip.me/assets/js/getVar.js
+
 ||v2links.org/v2links_theme/img/Download-here.webp
 v2links.org##a.link-details
 
@@ -4974,6 +5113,8 @@ vider.info##DIV.padding-10.ad-750
 ||viewdeos.com^
 
 @@||redirect.viglink.com/?u=$document,first-party
+
+vinted.*##.HmDNda_feed-grid__item--full-row
 
 vinted.pl##.Grid-module-scss-module__HmDNda__feed-grid__item--full-row
 
@@ -5240,6 +5381,10 @@ wykop.pl##^li.link:has(a[href*='wykop.pl/market'])
 ||wykop.pl/cdn/*/adblock_
 wykop.pl##.pub-slot-wrapper
 wykop.pl##:xpath(//a[@target="_blank"][(contains(@href, 'wykop.pl/article/') or contains(@href, 'wykop.pl/comments/') or contains(@href, 'wykop.pl/category/') or contains(@href, 'wykop.pl/tag/')) and (contains(@href, '/page') or contains(@href, '/home') or contains(@href, '/link') or contains(@href, '/entries'))])>img:upward(*:not(:only-child) > *:only-child)
+wykop.pl##+js(json-prune-xhr-response, data.[].adult)
+wykop.pl##+js(json-prune-xhr-response, data.adult)
+wykop.pl##+js(json-prune-xhr-response, data.[].comments.items.[].adult)
+wykop.pl##+js(json-prune-xhr-response, data.comments.items.[].adult)
 
 x.com##article a.absolute
 x.com##[inert]:remove-attr(inert)
@@ -5259,6 +5404,13 @@ x.com##+js(json-prune,                data.threaded_conversation_with_injections
 !||api.x.com/graphql/*/sportsRailScoresFollowsQuery?variables={"with_nfl":true,"with_mlb":true,"with_nba":true,"with_nhl":true}
 ||api.x.com/graphql/*/sportsRailScoresFollowsQuery?variables=
 ||api.x.com/fleets/v1/fleetline?only_spaces=true
+x.com##+js(json-prune, [].data.threaded_conversation_with_injections_v2.instructions.[].entries.[-].content.items.[].item.content.promotion)
+x.com##+js(json-prune, data.threaded_conversation_with_injections_v2.instructions.[].entries.[-].content.items.[].item.content.promotion)
+x.com##+js(json-prune-fetch-response, [].data.threaded_conversation_with_injections_v2.instructions.[].entries.[-].content.items.[].item.content.promotion)
+x.com##+js(json-prune-fetch-response, data.home.home_timeline_urt.instructions.[].entries.[-].content.content.promotion)
+x.com##+js(json-prune-fetch-response, data.threaded_conversation_with_injections_v2.instructions.[].entries.[-].content.items.[].item.content.promotion)
+!Zasubskrybuj wersję Premium po prawej stronie
+x.com##main + aside section:has(a[data-slot="xds-button"][href="/i/premium_sign_up"])
 
 ||adserver.xpanama.net^$domain=xda-developers.com,important
 
@@ -5326,3 +5478,10 @@ zone-telechargement.fyi##a[href^="https://dl-protect.link/rqst-direct-url?fn="]
 ||zone-telechargement.fyi/templates/zone/images/dl/telechargement-direct.png
 
 ||zopim.com^
+
+@@||ZYTPIRWAI.NET^$generichide
+about:blank$popup,domain=zytpirwai.net
+zytpirwai.net##TD.center[multilinks-noscroll="true"] > A#advertise
+zytpirwai.net##TD:has(A#advertise)
+zytpirwai.net##script:contains(e,n,t)
+||zytpirwai.net/*track
